@@ -1,0 +1,25 @@
+:root {
+  --primary-bg: #1a1a2e;
+  --secondary-bg: #16213e;
+  --accent-color: #e94560;
+  --text-primary: #ffffff;
+  --text-secondary: #8d8daa;
+  --hover-bg: #2a2a4a;
+  --verde: #27ae60;
+  --amarelo: #f7c45c;
+}
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  background-color: var(--primary-bg);
+  color: var(--text-primary);
+  backdrop-filter: blur(2px);
+}
+h1,h2,h3,h4,h5,p,a {
+  text-transform: uppercase;
+}
+a {
+  font-weight: 500;
+  color: #FFF;
+  text-decoration: inherit;
+}

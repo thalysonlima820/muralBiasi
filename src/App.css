@@ -1,0 +1,27 @@
+
+.main-content {
+  padding: 2%;
+    position: relative;
+}
+
+.content-header {
+  margin-bottom: 2%;
+    position: relative;
+}
+
+.welcome-message {
+  font-size: 1.8rem;
+  margin: 0;
+  margin-top: -20px;
+  color: var(--text-primary);
+    position: relative;
+}
+
+.content-area {
+  position: relative;
+  background-color: var(--secondary-bg);
+  border-radius: 12px;
+  margin-top: -5px;
+  height: 86vh;
+  width: 100%;
+}

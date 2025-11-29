@@ -1,0 +1,48 @@
+.title {
+    text-align: center;
+    padding: 20px;
+}
+
+.lista {
+    position: relative;
+    width: 100%;
+    display: flex;
+}
+
+.top3 {
+    width: 50%;
+    padding-left: 5%;
+}
+.restantes {
+    width: 50%;
+    padding-left: 5%;
+}
+
+.listasClass{
+    margin-top: -4%;
+}
+
+.barra {
+    background-color: var(--primary-bg);
+    width: 70%;
+    height: 30px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.progresso {
+    background-color: var(--accent-color);
+    position: absolute;
+    height: 100%;
+    border-radius: 20px;
+}
+.progressoCom {
+    background-color: var(--verde);
+    position: absolute;
+    height: 100%;
+    border-radius: 20px;
+}
+
+.porcentagem {
+    padding-left: 2%;
+}

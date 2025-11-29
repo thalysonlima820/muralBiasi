@@ -1,0 +1,67 @@
+.btnSair {
+    border: 1px solid var(--accent-color);
+    background-color: var(--secondary-bg);
+    color: var(--accent-color);
+    border-radius: 7px;
+    padding: 4px 6px; 
+    cursor: pointer;
+    transition: all 0.3s ease; 
+}
+
+.btnSair:hover {
+    background-color: var(--accent-color); 
+    color: var(--text-primary); 
+    border-color: var(--accent-color); 
+}
+
+.login-container {
+    width: 50%;
+  }
+  
+  .login-title {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    color: var(--accent-color);
+    text-align: center;
+  }
+  
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .login-input {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid var(--hover-bg);
+    border-radius: 5px;
+    background-color: var(--primary-bg);
+    color: var(--text-primary);
+  }
+  
+  .login-input::placeholder {
+    color: var(--text-secondary);
+  }
+  
+  .login-input:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 5px var(--accent-color);
+  }
+  
+  .login-button {
+    padding: 10px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--text-primary);
+    background-color: var(--accent-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .login-button:hover {
+    background-color: var(--hover-bg);
+  }
